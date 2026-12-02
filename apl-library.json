@@ -1,0 +1,20 @@
+{
+  "name": "exchangelib",
+  "package": "exchangelib",
+  "version": "1.0.0",
+  "title": "مكتبة exchangelib — مايكروسوفت إكستشينج للغة APL",
+  "description": "مايكروسوفت إكستشينج. كلمات عربية للغة APL تلف حزمة exchangelib.",
+  "entry": "exchangelib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "exchangelib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "exchangelib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-exchangelib"
+}
