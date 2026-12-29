@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة exchangelib للغة APL
 
 مايكروسوفت إكستشينج. كلمات عربية للغة APL تلف حزمة Python الحقيقية `exchangelib`.
